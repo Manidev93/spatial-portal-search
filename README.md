@@ -23,32 +23,6 @@ npm run dev
 
 The app will be available at http://localhost:5173.
 
-
-## How it works
-
-The app communicates with the NSW Spatial Collaboration Portal REST API using fetch.
-
-Results are paginated at 10 per page using the portal API's native `start` and `num` parameters.
-
-## Project structure
-
-```
-index.html            - Entry HTML
-src/
-  main.tsx            - React entry point, mounts App into the DOM
-  App.tsx             - Root component
-  App.css             - App-level styles
-  components/
-    SearchBar.tsx     - Search input and submit button
-    ResultList.tsx    - Results summary bar and list of items
-    ResultItem.tsx    - Single result item with thumbnail and metadata
-    Pagination.tsx    - Page navigation with ellipsis logic
-  services/
-    portalApi.ts      - Fetch wrapper for the portal REST API
-  types/
-    portal.ts         - TypeScript interfaces for the API response
-```
-
 ## Design
 
 UI components use the NSW Design System loaded via CDN. All styling uses the design system's CSS custom properties and utility classes.
@@ -77,5 +51,4 @@ UI components use the NSW Design System loaded via CDN. All styling uses the des
   ```
   orgid:0123456789ABCDEF -type:"Code Attachment" -type:"Featured Items" -type:"Symbol Set" -type:"Color Set" -type:"Windows Viewer Add In" -type:"Windows Viewer Configuration" -type:"Map Area" -typekeywords:"MapAreaPackage"
   ```
-
-
+  
