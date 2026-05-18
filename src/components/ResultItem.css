@@ -1,0 +1,12 @@
+.nsw-search-results .nsw-list-item__image {
+    margin: 0 1.5rem 0 0;
+}
+
+.nsw-search-results .nsw-list-item__image{
+    min-width: 11.625rem;
+    width: 11.625rem;
+}
+
+.nsw-search-results .nsw-list-item__image img {
+    max-width: 180px;
+}
