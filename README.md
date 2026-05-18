@@ -33,10 +33,20 @@ Results are paginated at 10 per page using the portal API's native `start` and `
 ## Project structure
 
 ```
+index.html            - Entry HTML
 src/
-  components/       React components (SearchBar, ResultList, ResultItem, Pagination)
-  services/         API layer (portalApi.ts)
-  types/            TypeScript interfaces for the portal API response
+  main.tsx            - React entry point, mounts App into the DOM
+  App.tsx             - Root component
+  App.css             - App-level styles
+  components/
+    SearchBar.tsx     - Search input and submit button
+    ResultList.tsx    - Results summary bar and list of items
+    ResultItem.tsx    - Single result item with thumbnail and metadata
+    Pagination.tsx    - Page navigation with ellipsis logic
+  services/
+    portalApi.ts      - Fetch wrapper for the portal REST API
+  types/
+    portal.ts         - TypeScript interfaces for the API response
 ```
 
 ## Design
